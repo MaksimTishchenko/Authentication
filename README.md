@@ -32,8 +32,8 @@ make dev
 ```
 
 Сервис будет доступен по адресу:  
-👉 http://localhost:8000  
-Swagger UI: http://localhost:8000/docs
+Основной URL: http://127.0.0.1:8000
+Swagger UI: http://127.0.0.1:8000/docs
 
 ---
 
@@ -54,7 +54,7 @@ Swagger UI: http://localhost:8000/docs
 Отправь POST-запрос:
 
 ```bash
-curl -X POST "http://localhost:8000/token" \
+curl -X POST "http://127.0.0.1:8000/token" \
      -H "accept: application/json" \
      -H "Content-Type: application/x-www-form-urlencoded" \
      -d "username=admin" \
